@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | DhruVasu Studios</title><meta name="description" content="Contact DhruVasu Studios for AI simulations, learning experiences and creative productions.">
+<meta name="theme-color" content="#07111f"><link rel="stylesheet" href="assets/styles.css"></head><body>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html" aria-label="DhruVasu Studios home"><img class="brand-logo" src="assets/dhruvasu-studios-logo.webp" alt="DhruVasu Studios logo"><span><span class="brand-name">DhruVasu Studios</span><span class="brand-sub">AI SIMULATIONS</span></span></a>
+<button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="edusim.html">EduSim</a><a href="medysim.html">MedySim Learnings</a><a href="autosim.html">AutoSim</a><a href="entersim.html">EnterSim</a><a href="index.html#ventures">Future Ventures</a></nav><a class="nav-cta" href="contact.html">Contact Us</a>
+</div></header>
+<main><section class="page-hero"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a> / Contact</div><div class="eyebrow">Let's Build Something Meaningful</div><h1>Contact <span class="accent">Us.</span></h1><p class="lead">Tell us about your organisation, idea or project. We'd be glad to hear from you.</p></div></section>
+<section class="section"><div class="container contact-layout"><div class="contact-details">
+<div class="eyebrow">Get in Touch</div><h2>Start a conversation.</h2>
+<div class="contact-item"><strong>Company Phone</strong><a href="tel:+919515735066">+91 95157 35066</a></div>
+<div class="contact-item"><strong>Email</strong><a href="mailto:dhruvasustudios@gmail.com">dhruvasustudios@gmail.com</a></div>
+<p>For institutional partnerships, simulation projects, creative productions and general enquiries, use the form.</p></div>
+<form class="contact-form" id="enquiryForm"><h2>Submit an Enquiry</h2>
+<label for="name">Name</label><input id="name" name="name" required>
+<label for="organisation">Organisation</label><input id="organisation" name="organisation">
+<label for="email">Email address</label><input id="email" name="email" type="email" required>
+<label for="phone">Phone number</label><input id="phone" name="phone" type="tel">
+<label for="division">Area of interest</label><select id="division" name="division"><option>EduSim</option><option>MedySim Learnings</option><option>AutoSim</option><option>EnterSim</option><option>EngySim</option><option>RealSim</option><option>SocSim</option><option>Other</option></select>
+<label for="message">Tell us about your enquiry</label><textarea id="message" name="message" rows="5" required></textarea>
+<button class="btn" type="submit">Prepare Enquiry Email ↗</button><p class="form-note">This form opens your email application with the enquiry details. It does not submit or store information on this website.</p>
+</form></div></section>
+<section class="section section-alt"><div class="container"><div class="eyebrow">Your Feedback Matters</div><h2>Share your feedback</h2><form class="contact-form feedback-form" id="feedbackForm">
+<label for="feedbackName">Name (optional)</label><input id="feedbackName" name="name">
+<label for="feedbackType">Feedback category</label><select id="feedbackType" name="type"><option>Website experience</option><option>Service or project enquiry</option><option>Suggestion</option><option>Other</option></select>
+<label for="feedbackMessage">Your feedback</label><textarea id="feedbackMessage" name="message" rows="4" required></textarea>
+<button class="btn" type="submit">Prepare Feedback Email ↗</button></form></div></section></main>
+<footer class="site-footer"><div class="container footer-inner"><span>© <span id="year"></span> DhruVasu Studios</span><span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></span></div></footer>
+<script src="assets/main.js"></script><script>
+function mailtoForm(formId, subject) {
+ const form=document.getElementById(formId);
+ form.addEventListener('submit', function(e){e.preventDefault();const data=new FormData(form);let body=[];
+ for (const [key,value] of data.entries()) body.push(key.charAt(0).toUpperCase()+key.slice(1)+': '+value);
+ window.location.href='mailto:dhruvasustudios@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body.join('\\n\\n'));});
+}
+mailtoForm('enquiryForm','Website Enquiry - DhruVasu Studios');
+mailtoForm('feedbackForm','Website Feedback - DhruVasu Studios');
+document.getElementById('year').textContent=new Date().getFullYear();
+</script></body></html>
