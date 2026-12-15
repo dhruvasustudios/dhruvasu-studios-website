@@ -1,30 +1,74 @@
-# DhruVasu Studios — AI Simulations Website
+# DVS Artificial Intelligence Simulations — Cinematic Website
 
-Responsive static website built with HTML, CSS and vanilla JavaScript.
+Responsive static website built with HTML, CSS, vanilla JavaScript, SVG and locally stored visual assets.
+
+## Brand
+- Company name: **DVS Artificial Intelligence Simulations**
+- Premium cinematic + corporate identity using deep navy, electric blue, platinum and champagne gold.
+- One shared master DVS logo is used consistently across the site.
+- The supplied MedySim Learnings logo is retained unchanged.
+
+## Homepage structure
+1. Cinematic hero with written company introduction and generated visual.
+2. Who We Are.
+3. Educational Content: MedySim Learnings, EduSim Learnings and EngSim Learnings — each marked Coming Soon.
+4. Specialised Divisions: AutoSim, then EnterSim.
+5. YouTube-ready demonstration showcase.
+6. New Frontiers: NewSim (news simulations), RealSim, SocSim and future opportunities.
+
+EngSim Learnings is listed only within Educational Content (own page: `engsim.html`). NewSim replaced EngySim under New Frontiers.
 
 ## Pages
-- `index.html` — corporate homepage and future ventures
-- `edusim.html` — EduSim
-- `medysim.html` — MedySim Learnings
-- `autosim.html` — AutoSim
-- `entersim.html` — EnterSim
-- `contact.html` — enquiries and feedback
-- `privacy.html` and `terms.html` — draft legal pages requiring review
+- `index.html` — corporate homepage.
+- `autosim.html`, `entersim.html`, `medysim.html`, `edusim.html` — division pages.
+- `contact.html`, `privacy.html`, `terms.html` — contact and legal pages.
 
-## Brand assets
-- `assets/dhruvasu-studios-logo.webp` — supplied parent-company logo
-- `assets/medysim-learnings-logo.webp` — supplied MedySim Learnings logo
+## Visual assets
+- `assets/dvs-hero-universe.jpg` — generated cinematic multi-domain hero visual.
+- `assets/*-cinematic.jpg` / `*-anatomy.jpg` / `*-discovery.jpg` — supporting visual crops used in homepage and division pages.
+- `assets/dvs-artificial-intelligence-simulations-logo.svg` — shared parent-company logo.
+- `assets/medysim-learnings-logo.webp` — supplied MedySim Learnings logo, retained.
+- Division logos are stored in `assets/` and reused consistently on cards and pages.
 
-The other division marks are currently typographic placeholders. Custom matching logo artwork for EduSim, AutoSim, EnterSim, EngySim, RealSim and SocSim can be added as separate assets when generated and approved.
+## Interaction
+- Division and future-venture cards enlarge, rise above neighbouring cards and bring their imagery forward on hover/focus.
+- Subject-specific custom desktop cursors are retained. Touch devices use the native pointer/touch interaction.
+- Reduced-motion preferences are respected for the new photographic effects.
 
-## Run locally
-Open `index.html` in a browser, or run `python -m http.server 8000` from this folder.
+## Video hosting
+The website is prepared for YouTube embeds. Add approved YouTube video IDs to the relevant showcase area when each demonstration is ready. Do not upload large video files to the GitHub Pages repository.
 
-## Publish free with GitHub Pages
-Create a repository, upload all files and folders, then enable Pages under Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
+## Publish checklist
+- Preview locally before replacing the live GitHub Pages files.
+- Add approved YouTube IDs as projects become ready.
+- Test mobile layout, navigation, contact forms and image loading.
+- Contact forms currently use `mailto:` and do not store submissions.
+- Privacy Policy and Terms are starter drafts and should be reviewed before public launch.
 
-## Important before launch
-- Contact and feedback forms use `mailto:` and open the visitor's email application. They do not store or automatically submit responses. Connect a form backend to receive submissions reliably.
-- Privacy Policy and Terms of Use are starter drafts, not legal advice. Have them reviewed and replace them with approved versions.
-- Add real, approved project images/videos and verify all claims, contact details and division descriptions before public launch.
-- No paid fonts, libraries or external JavaScript dependencies are required.
+## Homepage v4 (futuristic edition)
+- `index.html` now loads only `assets/home.css` + `assets/main.js` + `assets/home.js`. Other pages still use `styles.css`.
+- Fonts are self-hosted in `assets/fonts/` (works offline).
+- Logo: `dvs-artificial-intelligence-simulations-logo.svg` shows DVS with "Artificial Intelligence Simulations" on one line. `entersim-logo.svg` was invalid XML (unescaped &), which is why it never displayed; fixed. AutoSim logo redesigned, no longer cropped.
+- New images: see `IMAGE-PROMPTS.md`.
+- Adding YouTube videos: in `index.html`, paste a video ID or link into `data-youtube-id` (main stage) or `data-video-id` (each category button). Works over http(s), i.e. on GitHub Pages; embeds may not play when opened from a local folder.
+
+
+## Version 2 changes
+- Navigation now opens dedicated pages: `educational.html`, `autosim.html`, `entersim.html`, `ventures.html`, `work.html`, `contact.html`. No Contact Us button on the Contact page.
+- New pages: `educational.html`, `engsim.html`, `ventures.html` (NewSim, RealSim, SocSim), `work.html`.
+- AutoSim, EnterSim and EduSim heroes carry a looping 6-second-per-slide reel (`assets/reel-*.jpg`, `reel.css`, `reel.js`). These are animated image sequences, not video.
+- The homepage globe now rotates (`assets/globe.js`, canvas over the hero image; honours reduced-motion).
+- Website domain removed from all footers.
+- YouTube: paste an ID or link into `data-youtube-id` / `data-video-id` on `index.html` or `work.html` (`assets/video.js`).
+- NewSim covers only court-proven, sourced matters – legal review is recommended before launch.
+## Version 3 changes
+- Hero reels are now full-bleed animated backgrounds behind the page titles on every sub-page (Educational Content, EduSim, MedySim, EngSim, AutoSim, EnterSim, Future Ventures, Our Work, Contact), 6 seconds per slide, each with its own transition (wipe / iris / slide) and effect (speed streaks, scan lines, film flicker, focus pull).
+- Interactive: moving the mouse shifts the image (parallax) and a cyan spotlight/grid follows the pointer. Click a progress segment to jump slides.
+- EduSim is school-only; MedySim and EngSim have their own reels. New images: `reel-sch-*`, `reel-med-*`, `reel-eng-gears`.
+- Hero "Discuss ..." button removed from EduSim, MedySim and EngSim (still at the bottom of each page).
+- Cursor: every subject cursor now has a small white pointer arrow at the top-left; the click point is the arrow tip.
+
+## Version 4: private video admin + Web & App Services
+- `services.html`: Website Creation and Mobile App Creation, with enquiry form; linked in the menu, footer and homepage.
+- Videos are now loaded from a private admin (see `dvs-admin-worker/SETUP.md`, delivered separately). Sections: Showreel, School (EduSim), Medical (MedySim), Engineering (EngSim), AutoSim, EnterSim, NewSim.
+- Site side: `assets/config.js` (API address), `assets/videos-live.js`. Until the admin is set up, the "coming soon" placeholders stay.

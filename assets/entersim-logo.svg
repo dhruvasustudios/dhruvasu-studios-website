@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 160" role="img" aria-label="EnterSim - AI Film and Entertainment">
+<defs>
+ <linearGradient id="eg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1e8ff"/><stop offset=".45" stop-color="#b59aff"/><stop offset="1" stop-color="#6f4bd8"/></linearGradient>
+ <linearGradient id="es" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#c9bcff"/></linearGradient>
+ <radialGradient id="ec"><stop stop-color="#24204a"/><stop offset="1" stop-color="#0a0a1c"/></radialGradient>
+</defs>
+<g transform="translate(80 80)">
+ <circle r="68" fill="url(#ec)" stroke="url(#eg)" stroke-width="4"/>
+ <path d="M-54 14 A56 56 0 0 1 54 14" fill="none" stroke="#b59aff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="3 6"/>
+ <!-- film aperture -->
+ <circle r="38" fill="none" stroke="url(#es)" stroke-width="4"/>
+ <g fill="none" stroke="url(#eg)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 -38 L22 -6"/><path d="M33 -19 L3 17"/><path d="M33 19 L-9 24"/><path d="M0 38 L-22 6"/><path d="M-33 19 L-3 -17"/><path d="M-33 -19 L9 -24"/>
+ </g>
+ <circle r="6" fill="#f1e8ff"/>
+ <!-- play triangle accent -->
+ 
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="170" y="86" fill="url(#es)" font-size="62" font-weight="800" textLength="278" lengthAdjust="spacing">EnterSim</text>
+ <path d="M172 104 H450" stroke="url(#eg)" stroke-width="2" stroke-linecap="round"/>
+ <text x="172" y="130" fill="#c9b8ff" font-size="15" font-weight="700" textLength="276" lengthAdjust="spacing">AI FILM &amp; ENTERTAINMENT</text>
+</g></svg>
