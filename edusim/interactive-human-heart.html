@@ -103,6 +103,10 @@
       transform: translateY(-2px);
     }
 
+    .edu-embed{max-width:860px;margin:35px auto 10px;border:1px solid #24415e;border-radius:18px;overflow:hidden;background:#0b1e33}
+    .edu-embed iframe{display:block;width:100%;height:600px}
+    @media (max-width:650px){.edu-embed iframe{height:460px}}
+
     .edu-note {
       color: #8fa9c3;
       font-size: 12px;
@@ -193,25 +197,12 @@
           learning experience.
         </p>
 
-        <div class="edu-heart-image">
-          <img
-            src="../assets/heart-preview.png"
-            alt="Anatomical human heart 3D preview"
-          >
+        <div class="edu-embed">
+          <iframe src="https://learnanatomy3d.com/embed?organ=heart" width="800" height="600" style="border:0;max-width:100%" allow="fullscreen" loading="lazy" title="3D Heart Model: Chambers, Valves, Coronary Arteries"></iframe>
         </div>
-
-        <a
-          class="edu-button"
-          href="https://learnanatomy3d.com/organs/heart"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          EXPLORE THE 3D HEART
-        </a>
-
-        <p class="edu-note">
-          Opens an external interactive 3D learning experience.
-        </p>
+        <p class="edu-note">Drag to rotate, scroll to zoom, and use the full-screen button for a larger view.</p>
+        <p class="edu-note"><a href="https://learnanatomy3d.com/organs/heart" target="_blank" rel="noopener noreferrer" style="color:#8fd8ff">Interactive 3D Heart model by LearnAnatomy3D</a></p>
+        <a class="edu-button" href="../edusim.html">&larr; ../edusim.html TO EDUSIM LEARNINGS</a>
 
       </section>
 

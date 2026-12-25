@@ -1,6 +1,8 @@
 document.addEventListener('DOMContentLoaded',()=>{
  const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('.nav-links');
  if(menu&&nav){menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open);});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.setAttribute('aria-expanded','false');nav.classList.remove('open');}));}
+ document.querySelectorAll('.nav-dd-btn').forEach(b=>{b.addEventListener('click',e=>{e.stopPropagation();const dd=b.parentNode,o=!dd.classList.contains('open');dd.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o))})});
+ document.addEventListener('click',()=>document.querySelectorAll('.nav-dd.open').forEach(d=>{d.classList.remove('open');d.firstElementChild.setAttribute('aria-expanded','false')}));
  document.querySelectorAll('[data-year]').forEach(el=>el.textContent=new Date().getFullYear());
  // Subject-specific cursor SVGs. Falls back to the system cursor on touch devices.
  const cursorArt={
@@ -14,7 +16,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   news:'<path d="M5 6 H22 V26 H8 Q5 26 5 23Z M22 11 H27 V23 Q27 26 24 26 H8 M9 11 H18 M9 16 H18 M9 21 H15"/>',
   social:'<circle cx="16" cy="9" r="4"/><circle cx="7" cy="13" r="3"/><circle cx="25" cy="13" r="3"/><path d="M8 28 Q8 18 16 18 Q24 18 24 28 M1 27 Q1 19 7 19 M31 27 Q31 19 25 19"/>'
  };
- function cursorUrl(kind){const path=cursorArt[kind]||cursorArt.dvs;const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42"><g transform="translate(9 9) scale(.92)" fill="#07111f" stroke="#75e5ef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${path}</g><path d="M2 2 L2 15 L5.6 11.7 L8.2 17.4 L10.6 16.3 L8 10.7 L13 10.4Z" fill="#ffffff" stroke="#07111f" stroke-width="1.4" stroke-linejoin="round"/></svg>`;return `url("data:image/svg+xml,${encodeURIComponent(svg)}") 2 2, auto`;}
+ function cursorUrl(kind){const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><path d="M4 2 L4 25 L10 19.5 L14.6 29 L19 27 L14.4 17.6 L22.5 17.6Z" fill="#1f8cff" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 2 L4 25 L10 19.5 L14.6 29 L19 27 L14.4 17.6 L22.5 17.6Z" fill="none" stroke="#06223f" stroke-width=".6" stroke-linejoin="round" opacity=".6"/></svg>`;return `url("data:image/svg+xml,${encodeURIComponent(svg)}") 4 2, auto`;}
  const coarse=window.matchMedia('(pointer: coarse)').matches;
  function setCursor(kind){if(!coarse)document.documentElement.style.setProperty('--subject-cursor',cursorUrl(kind));}
  setCursor(document.body.dataset.cursor||'dvs');

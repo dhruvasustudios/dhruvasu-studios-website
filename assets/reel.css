@@ -168,3 +168,26 @@
 .svc-steps h3{margin:0 0 6px;font-size:20px}.svc-steps p{margin:0;font-size:14px}
 @media(max-width:900px){.svc-grid{grid-template-columns:1fr}.svc-steps{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.svc-steps{grid-template-columns:1fr}}
+
+.vg-thumb.nothumb img{display:none}
+.vg-thumb.nothumb{background:radial-gradient(circle at 70% 30%,rgba(77,227,242,.25),transparent 55%),linear-gradient(135deg,#0c2342,#060d1c)}
+.svc-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.svc-grid-3{grid-template-columns:1fr}}
+
+/* v8: tighter child-page banners and spacing */
+.page-hero.has-bg{min-height:clamp(330px,42vh,410px);padding:108px 0 52px}
+.page-hero.has-bg h1{font-size:clamp(38px,5vw,60px);line-height:1.05}
+.page-hero.has-bg .breadcrumb{margin-bottom:14px}
+.page-hero.has-bg .eyebrow{margin-bottom:10px}
+.page-hero.has-bg .hero-tag{margin:10px 0 12px}
+.page-hero.has-bg .lead{margin-top:0;font-size:clamp(1rem,1.6vw,1.15rem)}
+.page-hero.has-bg .division-logo-wrap{margin:0 0 14px;max-width:240px}
+.page-hero.has-bg .division-logo,.page-hero.has-bg .division-logo-card{width:200px!important;height:auto!important}
+.page-hero.has-bg .reel-tag{top:96px}
+.herobg figcaption{bottom:38px}.herobg .reel-bar{bottom:20px}
+.section{padding:64px 0}
+.section-head{margin-bottom:30px}
+@media(max-width:700px){.page-hero.has-bg{min-height:0;padding:96px 0 70px}.section{padding:48px 0}}
+
+html body .nav-dd-btn{padding:0;font-size:inherit;font-weight:inherit;color:inherit}
+html body .nav-dd-btn.active,html body .nav-dd-btn:hover{color:#fff}

@@ -5,7 +5,7 @@
  var nodes=[].slice.call(document.querySelectorAll('[data-video-section]'));
  if(!nodes.length||!base)return;
  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
- function card(v){return '<button class="vg-item" type="button" data-id="'+v.id+'" aria-label="Play '+esc(v.title||'video')+'"><span class="vg-thumb"><img loading="lazy" src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg" alt=""><i>▶</i></span><span class="vg-title">'+esc(v.title||'Simulation video')+'</span></button>'}
+ function card(v){return '<button class="vg-item" type="button" data-id="'+v.id+'" aria-label="Play '+esc(v.title||'video')+'"><span class="vg-thumb"><img loading="lazy" src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg" alt="" onload="if(this.naturalWidth<200)this.parentNode.classList.add(\'nothumb\')" onerror="this.parentNode.classList.add(\'nothumb\')"><i>▶</i></span><span class="vg-title">'+esc(v.title||'Simulation video')+'</span></button>'}
  function grid(list){return '<div class="vg-grid">'+list.map(card).join('')+'</div>'}
  fetch(base+'/api/videos').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
   nodes.forEach(function(n){

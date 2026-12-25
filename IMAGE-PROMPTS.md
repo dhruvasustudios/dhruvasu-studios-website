@@ -28,3 +28,10 @@ To upgrade any of them, generate a 16:10 (1600x1000) image and save it over the 
 - `reel-med-1-surgery.jpg`: simulated surgical theatre with a holographic patient scan and robotic arm.
 - `reel-med-2-lungs.jpg`: nursing students studying a glowing 3D lung hologram.
 - `reel-eng-gears.jpg`: precision gears and mechanisms with blueprint overlays.
+
+## Society First images (same filenames)
+- `soc-her1/her2`: women speaking at a podium to a crowd at sunset; row of women with raised fists on a city rooftop.
+- `soc-women1/women2`: glowing pink awareness ribbon with heartbeat line; doctor and woman with a holographic health shield.
+- `soc-drug1/drug2`: young people with arms raised at sunrise; brain hologram with crossed-out pills.
+- `soc-bet1/bet2`: phone showing betting odds wrapped in chains; person walking away from a crumbling neon "BET" sign at dawn.
+- `soc-better1/better2`: community holding hands before a sunrise skyline; network of people around a growing sapling.

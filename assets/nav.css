@@ -1,0 +1,17 @@
+/* Catalogue dropdown */
+.nav-dd{position:relative;display:flex;align-items:center}
+.nav-dd-btn{background:none;border:0;font:inherit;color:inherit;cursor:inherit;padding:9px 12px;border-radius:999px;font-size:13px;font-weight:500;color:#b9c9dc;transition:color .25s}
+.nav-dd-btn i{font-style:normal;font-size:10px;opacity:.8;margin-left:2px}
+.nav-dd-btn:hover,.nav-dd-btn.active,.nav-dd.open .nav-dd-btn{color:#fff}
+.nav-dd-menu{position:absolute;top:100%;left:0;min-width:230px;padding:8px;margin-top:4px;background:rgba(5,12,24,.97);border:1px solid rgba(130,190,255,.22);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.6);display:none;z-index:60}
+.nav-dd-menu::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
+.nav-dd-menu a{display:block!important;padding:11px 14px!important;border-radius:10px!important;font-size:14px!important;white-space:nowrap}
+.nav-dd-menu a::after{display:none!important}
+.nav-dd-menu a:hover,.nav-dd-menu a.active{background:rgba(77,227,242,.1)}
+@media(hover:hover){.nav-dd:hover .nav-dd-menu{display:block}}
+.nav-dd:focus-within .nav-dd-menu,.nav-dd.open .nav-dd-menu{display:block}
+.nav-links.open .nav-dd{display:block}
+.nav-links.open .nav-dd-btn{display:block;width:100%;text-align:left;padding:14px 10px;font-size:16px}
+.nav-links.open .nav-dd-menu{position:static;display:block;border:0;box-shadow:none;background:none;padding:0 0 6px 14px;margin:0;min-width:0}
+.nav-links.open .nav-dd-menu::before{display:none}
+.nav-links.open .nav-dd-menu a{padding:11px 10px!important;font-size:15px!important;color:#9fb2c9}
