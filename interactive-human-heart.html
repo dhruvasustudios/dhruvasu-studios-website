@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Human Heart | EduSim Learnings</title>
+  <meta name="description" content="Explore the human heart through an interactive 3D learning experience by EduSim Learnings.">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #071426;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    .edu-page {
+      min-height: 100vh;
+    }
+
+    .edu-header {
+      padding: 24px 7%;
+      border-bottom: 1px solid #20364f;
+    }
+
+    .edu-brand {
+      color: #55d9ff;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    .edu-subtitle {
+      color: #a8c4df;
+      font-size: 12px;
+      letter-spacing: 3px;
+      margin-top: 4px;
+    }
+
+    .edu-hero {
+      max-width: 1150px;
+      margin: auto;
+      padding: 65px 25px;
+      text-align: center;
+    }
+
+    .edu-label {
+      color: #55d9ff;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .edu-hero h1 {
+      font-size: clamp(32px, 5vw, 54px);
+      margin: 15px 0;
+      line-height: 1.15;
+    }
+
+    .edu-description {
+      max-width: 720px;
+      margin: 0 auto;
+      color: #b4c6da;
+      font-size: 17px;
+    }
+
+    .edu-heart-image {
+      max-width: 760px;
+      margin: 35px auto;
+      border: 1px solid #24415e;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #0b1e33;
+    }
+
+    .edu-heart-image img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .edu-button {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 16px 32px;
+      border-radius: 7px;
+      background: #13a9d1;
+      color: #041523;
+      font-weight: bold;
+      text-decoration: none;
+      letter-spacing: 1px;
+      transition: 0.3s;
+    }
+
+    .edu-button:hover {
+      background: #55d9ff;
+      transform: translateY(-2px);
+    }
+
+    .edu-embed{--crop:40px;position:relative;width:min(1500px,calc(100vw - 32px));margin:35px 0 10px 50%;transform:translateX(-50%);height:clamp(520px,82vh,920px);border:1px solid #24415e;border-radius:18px;overflow:hidden;background:#0b1e33}
+    .edu-embed iframe{position:absolute;top:0;left:0;width:100%;height:calc(100% + var(--crop));border:0}
+    @media (max-width:650px){.edu-embed{height:74vh;min-height:480px}}
+
+    .edu-note {
+      color: #8fa9c3;
+      font-size: 12px;
+      margin-top: 12px;
+    }
+
+    .edu-learning {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 25px 70px;
+    }
+
+    .edu-learning h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .edu-topics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .edu-topic {
+      padding: 24px;
+      background: #10243a;
+      border: 1px solid #203c57;
+      border-radius: 12px;
+    }
+
+    .edu-topic h3 {
+      color: #55d9ff;
+      margin-bottom: 8px;
+    }
+
+    .edu-topic p {
+      color: #b4c6da;
+      font-size: 14px;
+    }
+
+    .edu-footer {
+      border-top: 1px solid #20364f;
+      text-align: center;
+      padding: 30px 15px;
+      color: #a8c4df;
+      font-size: 13px;
+    }
+
+    .edu-footer strong {
+      color: #55d9ff;
+    }
+
+    @media (max-width: 650px) {
+      .edu-topics {
+        grid-template-columns: 1fr;
+      }
+
+      .edu-header {
+        padding: 20px;
+      }
+
+      .edu-hero {
+        padding-top: 45px;
+      }
+    }
+  </style>
+<link rel="stylesheet" href="../assets/auth.css"></head>
+
+<body>
+  <div class="edu-page">
+
+    <header class="edu-header">
+      <div class="edu-brand">EDUSIM LEARNINGS</div>
+      <div class="edu-subtitle">INTERACTIVE EDUCATIONAL SIMULATIONS</div>
+    </header>
+
+    <main>
+      <section class="edu-hero">
+
+        <div class="edu-label">EXPLORE THE HUMAN BODY</div>
+
+        <h1>Interactive Human Heart</h1>
+
+        <p class="edu-description">
+          Discover the remarkable structure and functioning of the
+          human heart through an immersive three-dimensional
+          learning experience.
+        </p>
+
+        <div class="edu-embed" data-protected data-src="https://learnanatomy3d.com/embed?organ=heart" data-title="3D Heart Model: Chambers, Valves, Coronary Arteries"></div>
+        <p class="edu-note">Drag to rotate, scroll to zoom, and use the full-screen button for a larger view.</p>
+
+      </section>
+
+      <section class="edu-learning">
+        <h2>What Will You Explore?</h2>
+
+        <div class="edu-topics">
+
+          <div class="edu-topic">
+            <h3>Heart Chambers</h3>
+            <p>Understand the four chambers and their functions.</p>
+          </div>
+
+          <div class="edu-topic">
+            <h3>Heart Valves</h3>
+            <p>Discover how valves regulate the flow of blood.</p>
+          </div>
+
+          <div class="edu-topic">
+            <h3>Blood Circulation</h3>
+            <p>Explore how blood travels through the heart and body.</p>
+          </div>
+
+          <div class="edu-topic">
+            <h3>Heart Function</h3>
+            <p>Learn how the heart pumps blood throughout the body.</p>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="edu-footer">
+      <strong>Reimagining Education. Empowering Generations.</strong>
+      <br>
+      Powered by DhruVasu Studios
+    </footer>
+
+  </div>
+<script src="../assets/config.js"></script><script src="../assets/auth.js"></script></body>
+</html>

@@ -103,8 +103,8 @@
       transform: translateY(-2px);
     }
 
-    .edu-embed{position:relative;width:min(1500px,calc(100vw - 32px));margin:35px 0 10px 50%;transform:translateX(-50%);height:clamp(520px,82vh,920px);border:1px solid #24415e;border-radius:18px;overflow:hidden;background:#0b1e33}
-    .edu-embed iframe{position:absolute;top:0;left:0;width:100%;height:calc(100% + 64px);border:0}
+    .edu-embed{--crop:40px;position:relative;width:min(1500px,calc(100vw - 32px));margin:35px 0 10px 50%;transform:translateX(-50%);height:clamp(520px,82vh,920px);border:1px solid #24415e;border-radius:18px;overflow:hidden;background:#0b1e33}
+    .edu-embed iframe{position:absolute;top:0;left:0;width:100%;height:calc(100% + var(--crop));border:0}
     @media (max-width:650px){.edu-embed{height:74vh;min-height:480px}}
 
     .edu-note {
