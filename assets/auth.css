@@ -1,0 +1,17 @@
+/* Free member sign-in gate for 3D pages */
+.auth-card{position:absolute;inset:0;display:flex;padding:20px;overflow:auto;background:radial-gradient(ellipse at 50% 0,#12345a,#071423 70%);color:#eaf3fb;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.auth-box{width:min(420px,100%);text-align:left;margin:auto}
+.auth-box h2{margin:0 0 4px;font-size:24px}.auth-box p.sub{margin:0 0 16px;color:#9fb6cd;font-size:14px}
+.auth-tabs{display:flex;gap:6px;margin-bottom:16px;background:#0a1b2e;border:1px solid #24415e;border-radius:12px;padding:4px}
+.auth-tabs button{flex:1;background:none;border:0;color:#9fb6cd;padding:10px;border-radius:9px;font:600 14px inherit;font-family:inherit;cursor:pointer}
+.auth-tabs button.on{background:#13a9d1;color:#041523}
+.auth-box label{display:block;margin:10px 0 5px;font-size:13px;color:#b4c6da}
+.auth-box input{width:100%;background:#06101e;border:1px solid #2a4968;border-radius:10px;color:#fff;padding:12px;font:inherit;font-size:15px}
+.auth-box input:focus{outline:2px solid #55d9ff;outline-offset:1px}
+.auth-go{width:100%;margin-top:16px;background:#13a9d1;color:#041523;border:0;border-radius:10px;padding:13px;font:700 15px inherit;font-family:inherit;cursor:pointer;letter-spacing:.5px}
+.auth-go:disabled{opacity:.6}
+.auth-err{min-height:20px;margin-top:10px;color:#ff9aa8;font-size:13px}
+.auth-note{margin-top:8px;color:#7f98b2;font-size:12px}
+.auth-bar{max-width:min(1500px,calc(100vw - 32px));margin:10px auto 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#a8c4df;font-size:13px}
+.auth-bar button{background:none;border:0;color:#55d9ff;text-decoration:underline;font:inherit;cursor:pointer}
+.auth-box [hidden]{display:none}

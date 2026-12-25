@@ -100,3 +100,10 @@ The website is prepared for YouTube embeds. Add approved YouTube video IDs to th
 ## Version 11
 - Pointer is now a single blue arrow on every page (no subject icons).
 - 3D Heart page embeds learnanatomy3d.com inside the page (iframe + attribution link) instead of opening their site.
+
+## Version 12
+- 3D Heart page: full-width viewer, credit strip/links/back button removed.
+- Free member registration + sign-in (User ID and password) gates the 3D viewer: assets/auth.js, assets/auth.css, reusable on any page with a data-protected element.
+- Requires the updated admin worker: set AUTH_SECRET, then wrangler deploy (see dvs-admin-worker/SETUP.md). Members are managed in the admin page.
+- Note: the LearnAnatomy3D embed itself is public, so this sign-in is a registration gate, not a paywall. A paid version needs your own 3D models hosted behind the login.
+- v12.1: logo emblem now reads DVS.
