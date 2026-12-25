@@ -103,7 +103,7 @@
       transform: translateY(-2px);
     }
 
-    .edu-embed{--crop:40px;position:relative;width:min(1500px,calc(100vw - 32px));margin:35px 0 10px 50%;transform:translateX(-50%);height:clamp(520px,82vh,920px);border:1px solid #24415e;border-radius:18px;overflow:hidden;background:#0b1e33}
+    .edu-embed{--crop:40px;position:relative;width:min(1500px,calc(100vw - 32px));margin:12px 0 10px 50%;transform:translateX(-50%);height:clamp(520px,82vh,920px);border:1px solid #24415e;border-radius:18px;overflow:hidden;background:#0b1e33}
     .edu-embed iframe{position:absolute;top:0;left:0;width:100%;height:calc(100% + var(--crop));border:0}
     @media (max-width:650px){.edu-embed{height:74vh;min-height:480px}}
 
@@ -173,6 +173,13 @@
         padding-top: 45px;
       }
     }
+
+    .edu-brand a{display:inline-flex;align-items:center;gap:12px;color:#55d9ff;text-decoration:none;font-size:26px;font-weight:700;letter-spacing:.3px;text-transform:none}
+    .edu-brand a:hover{color:#fff}
+    .edu-brand a span{display:block}
+    .edu-backrow{width:min(1500px,calc(100vw - 32px));margin:30px 0 0 50%;transform:translateX(-50%);text-align:left}
+    .edu-back{display:inline-flex;align-items:center;gap:8px;margin:0;padding:10px 18px;border:1px solid #2b5a80;border-radius:999px;color:#bfe9ff;text-decoration:none;font-size:14px;font-weight:600;background:rgba(85,217,255,.08)}
+    .edu-back:hover{background:rgba(85,217,255,.2);color:#fff}
   </style>
 <link rel="stylesheet" href="assets/auth.css"></head>
 
@@ -180,12 +187,13 @@
   <div class="edu-page">
 
     <header class="edu-header">
-      <div class="edu-brand">EDUSIM LEARNINGS</div>
-      <div class="edu-subtitle">INTERACTIVE EDUCATIONAL SIMULATIONS</div>
+      <div class="edu-brand"><a href="edusim.html" aria-label="EduSim Learnings - back to EduSim"><svg viewBox="0 0 100 100" width="44" height="44" aria-hidden="true"><defs><linearGradient id="eg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#23d9e8"/><stop offset="1" stop-color="#eaf4ff"/></linearGradient></defs><g fill="none" stroke="url(#eg)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(-8 -6) scale(1.35)"><path d="M22 48 Q50 25 78 48 V78 Q50 56 22 78Z"/><path d="M50 43 V75"/><path d="M50 22 L56 31 L50 40 L44 31Z"/></g></svg><span>EduSim Learnings</span></a></div>
+      <div class="edu-subtitle">Interactive educational simulations</div>
     </header>
 
     <main>
       <section class="edu-hero">
+
 
         <div class="edu-label">EXPLORE THE HUMAN BODY</div>
 
@@ -197,6 +205,7 @@
           learning experience.
         </p>
 
+        <div class="edu-backrow"><a class="edu-back" href="edusim.html">&larr; Back to EduSim</a></div>
         <div class="edu-embed" data-protected data-src="https://learnanatomy3d.com/embed?organ=heart" data-title="3D Heart Model: Chambers, Valves, Coronary Arteries"></div>
         <p class="edu-note">Drag to rotate, scroll to zoom, and use the full-screen button for a larger view.</p>
 
